@@ -1,0 +1,9 @@
+export { default as AdminDashboard } from './AdminDashboard';
+export { default as DashboardOverview } from './DashboardOverview';
+export { default as ManageTrainers } from './ManageTrainers';
+export { default as ManageCourses } from './ManageCourses';
+export { default as ManageWorkers } from './ManageWorkers';
+export { default as ReportsCertificates } from './ReportsCertificates';
+export { default as SystemSettings } from './SystemSettings';
+export { default as Profile } from './Profile';
+export { default as UserManagement } from './UserManagement';
